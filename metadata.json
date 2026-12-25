@@ -1,0 +1,6 @@
+{
+  "name": "Mineral Field — 3D Generative Sculpture",
+  "description": "Interactive GPU-accelerated 3D point-cloud sculpture with GLSL volumetric field eruption, PBR soft shadows, bloom post-processing, and a ZIG SIM virtual controller.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
